@@ -1,0 +1,11 @@
+name: era5-mauritius
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - matplotlib
+  - jupyter
